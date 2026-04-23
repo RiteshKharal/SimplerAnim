@@ -1,0 +1,28 @@
+{
+  "name": "simpleranim",
+  "version": "1.0.0",
+  "description": "A package to simply css animations.",
+  "keywords": [
+    "css",
+    "animation",
+    "package",
+    "npm",
+    "simple",
+    "easy"
+  ],
+  "homepage": "https://github.com/RiteshKharal/SimplerAnim#readme",
+  "bugs": {
+    "url": "https://github.com/RiteshKharal/SimplerAnim/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RiteshKharal/SimplerAnim.git"
+  },
+  "license": "ISC",
+  "author": "Ritesh kharal",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
